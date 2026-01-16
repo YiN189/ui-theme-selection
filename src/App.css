@@ -1,0 +1,31 @@
+/* Container and transitions */
+.app-wrapper {
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+  padding: 40px;
+}
+
+/* Light Theme Styles */
+.light {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Dark Theme Styles */
+.dark {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+/* UI Card styling */
+.settings-panel, .preview-card {
+  border: 1px solid #888;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: rgba(125, 125, 125, 0.1);
+}
+
+.control { margin: 10px 0; }
+.reset-btn { margin-top: 20px; color: red; cursor: pointer; }
+button { margin-left: 5px; padding: 5px 10px; cursor: pointer; }
